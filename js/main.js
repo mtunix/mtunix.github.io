@@ -12,7 +12,7 @@ const projects = [...document.querySelectorAll('.project')].map(element => {
     element,
     hash: `#${element.id}`,
     link: element.querySelector('.project-link'),
-    firstTarget: element.querySelector('.links a').href,
+    firstTarget: element.querySelector('.links a'),
     picture: figure && new Picture(figure),
   };
 });
@@ -55,7 +55,7 @@ function handleKey(event) {
     selectNeighbour(step);
   } else if (event.key === 'Enter' && isOnSelection) {
     event.preventDefault();
-    location.assign(selected.firstTarget);
+    selected.firstTarget.click();
   }
 }
 

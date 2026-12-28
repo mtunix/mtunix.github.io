@@ -27,6 +27,13 @@ There are three ways to show a project:
 | `js/main.js` | selecting projects by link, keyboard and scrolling |
 | `js/picture.js` | lets a picture develop from pixels into the real thing |
 | `js/dither.js` | turns an image into dots of one colour |
+| `js/count.js` | counts clicks on links |
+
+## Visitor numbers
+
+[GoatCounter](https://www.goatcounter.com) counts visits and clicks on links, without cookies. The numbers are at
+<https://mtunix.goatcounter.com>. Visits to `localhost` are not counted. To leave out your own visits, open
+<https://mtunix.github.io/#toggle-goatcounter> once in each browser.
 
 ## Running it
 
